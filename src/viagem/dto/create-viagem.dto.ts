@@ -4,7 +4,8 @@ export class CreateViagemDto {
     dataSaida: Date;
     dataChegada: Date;
     valor: number;
-
+    destinos?: string[];
+    
 }
 
 export class PartialType {id: number;}

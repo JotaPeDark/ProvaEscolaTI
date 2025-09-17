@@ -28,6 +28,16 @@ export class ViagemService {
     return existingViagem;
   }
 
+  async addDestinoViagem(viagemId: string, destinoId: string): Promise<Viagem> {
+    const viagem = await this.viagemModel.findById(viagemId);
+    return this.getViagem(viagemId);
+  }
+
+  async removeDestinoViagem(viagemId: string, destinoId: string): Promise<Viagem> {
+    const viagem = await this.viagemModel.findById(viagemId);
+    return this.getViagem(viagemId);
+  }
+
   async updateViagem(ViagemId: string, updateViagemDto: UpdateViagemDto): Promise<Viagem> {
     const existingViagem = await this.viagemModel.findByIdAndUpdate(ViagemId, updateViagemDto, { new: true });
     if (!existingViagem) {
