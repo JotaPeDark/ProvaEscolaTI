@@ -1,33 +1,44 @@
 <!DOCTYPE html>
-<html lang="pt-br" dir="ltr">
+<html lang="pt-br">
 
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width">
-    <title> CRUD </title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 
 <body>
-    <h1> Rodoviaria </h1>
+
     <div>
-        <ul id="viagems">
-        </ul>
+        <ul id="viagens-list"></ul>
     </div>
-    <div id="viagem-info">
+
+    <div>
+        <form id="create-viagem">
+            <div>
+                <label>Nome:</label>
+                <input type="text" name="nome" required>
+            </div>
+            <div>
+                <label>Data de Saída:</label>
+                <input type="date" name="dataSaida" required>
+            </div>
+            <div>
+                <label>Data de Chegada:</label>
+                <input type="date" name="dataChegada" required>
+            </div>
+            <div>
+                <label>Valor:</label>
+                <input type="number" name="valor" step="0.01" required>
+            </div>
+            <div>
+                <label>Destinos:</label>
+                <select id="destinos-select" multiple></select>
+            </div>
+            <button type="submit">Criar Viagem</button>
+        </form>
     </div>
-    <h2>Adicionar nova viagem:</h2>
-    <form id="create-viagem">
-        Name:<br>
-        <input type="text" name="nome"><br>
-        dataSaida:<br>
-        <input type="text" name="dataSaida"><br>
-        dataChegada:<br>
-        <input type="text" name="dataChegada"><br>
-        valor:<br>
-        <input type="text" name="valor"><br>
-        <input type="submit" name="submit" id="submit-new">
-    </form>
-    <script src="script.js"></script>
+
+    <script src="server.js"></script>
 </body>
 
 </html>
